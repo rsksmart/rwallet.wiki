@@ -1,4 +1,3 @@
-## Fastlane
 
 ### Set up Fastlane
 <table width="100%" >
