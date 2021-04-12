@@ -33,6 +33,3 @@ Add `android:usesCleartextTraffic="true"`  to the `<application` node that s
 
 If you are using a real device (not a emulator) the `SERVER_URL` needs to be changed to `http://10.0.2.2:1338/` , as ‘localhost’ will refer to the device.
 
-## Server
-The jobs that run on the server may use a lot of memory, causing some requests to timeout. In order to avoid that, you can temporarily comment the jobs on `src/job/transaction.js` file under `run()` function.
-Another option will be provided to avoid this process when [server issue #52](https://github.com/rootstock/rwallet-server/issues/52) is done.
