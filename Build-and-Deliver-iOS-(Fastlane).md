@@ -19,6 +19,9 @@
 </table>
 
 ## Setup fastlane environment variable
+
+Add a file in `fastlane` folder called `.env` and fill it with the following config:
+
 ```
 APP_IDENTIFIER="com.rsk.rwallet.reactnative"
 
@@ -42,14 +45,6 @@ FASTLANE_ITC_TEAM_NAME=""
 GIT_URL="git@xxx.com:xxxx/xxxxx.git"
 MATCH_PASSWORD=""
 
-
-# Android sign file
-ANDROID_SIGN_FILE="android/app/keystores/release.rwallet.jks"
-ANDROID_SIGN_PASSWORD=""
-ANDROID_SIGN_KEY_ALIAS="key0"
-ANDROID_SIGN_KEY_PASSWORD=""
-
-
 SLACK_URL=""
 ```
 
@@ -64,6 +59,3 @@ SLACK_URL=""
 1. Once match is set, run `fastlane ios beta version:<version_number> build:<build_number>` to push to TestFlight.
     For example, `fastlane ios beta version:0.8.1 build:3` (build parameter can be omitted for auto-increment)
 
-### build on Android
-1. Make sure you have Android Studio installed, so that it is easy to sync the gradle build config.
-1. To build the APK, run `fastlane android build_apk version:<version_number> code:<version_code>`
