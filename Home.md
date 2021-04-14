@@ -1,1 +1,8 @@
-Welcome to the rwallet wiki!
+# Welcome to the rWallet wiki!
+
+# Getting Started
+
+1. [Setup Local Environment] (Setup-Local-environment)
+1. [How to debug Dapp](Debug-Dapp-Browser-with-an-Emulator-and-Chrome)
+1. [Build and Deliver - Android](Build-and-Deliver---Android-(Fastlane))
+1. [Build and Deliver - iOS](Build-and-Deliver-iOS-(Fastlane))
