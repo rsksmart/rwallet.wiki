@@ -1,4 +1,6 @@
-# Welcome to the rWallet wiki!
+Welcome to the rWallet wiki!
+
+[![Node.js CI](https://github.com/rsksmart/rwallet/actions/workflows/node.js.yml/badge.svg)](https://github.com/rsksmart/rwallet/actions/workflows/node.js.yml)
 
 # Getting Started
 
