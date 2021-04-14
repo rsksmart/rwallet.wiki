@@ -1,61 +1,60 @@
 
-### Set up Fastlane
-<table width="100%" >
-<tr>
-<th width="33%"><a href="http://brew.sh">Homebrew</a></td>
-<th width="33%">Installer Script</td>
-<th width="33%">Rubygems</td>
-</tr>
-<tr>
-<td width="33%" align="center">macOS</td>
-<td width="33%" align="center">macOS</td>
-<td width="33%" align="center">macOS or Linux with Ruby 2.0.0 or above</td>
-</tr>
-<tr>
-<td width="33%"><code>brew install fastlane</code></td>
-<td width="33%"><a href="https://download.fastlane.tools">Download the zip file</a>. Then double click on the <code>install</code> script (or run it in a terminal window).</td>
-<td width="33%"><code>sudo gem install fastlane -NV</code></td>
-</tr>
-</table>
+### Install Fastlane
 
-## Setup fastlane environment variable
+- [Install Fastlane Doc](https://docs.fastlane.tools/getting-started/ios/setup/#homebrew-macos)
 
-Add a file in `fastlane` folder called `.env` and fill it with the following config:
+### Setup fastlane environment variable
 
-```
-APP_IDENTIFIER="com.rsk.rwallet.reactnative"
+- Add a file in `./fastlane` folder called `.env`, you can use template file: [`.fastlane/.env.ios`](https://github.com/rsksmart/rwallet/blob/master/fastlane/.env.ios)
+- **Note** : Read carefully the comments on the file, on how to fill the values.
 
-
-# Apple id
-USERNAME=""
-
-# Apple password
-FASTLANE_PASSWORD=""
-
-# Apple specific password
-FASTLANE_APPLE_APPLICATION_SPECIFIC_PASSWORD=""
-
-# Apple developer team id
-TEAM_ID=""
-
-# itunes connect team name
-FASTLANE_ITC_TEAM_NAME=""
-
-# Apple certs storage
-GIT_URL="git@xxx.com:xxxx/xxxxx.git"
-MATCH_PASSWORD=""
-
-SLACK_URL=""
-```
-
-### Build on iOS
-1. <a href="https://developer.apple.com/news/?id=12232019b">The App Store will no longer accept new apps using UIWebView as of April 2020 and app updates using UIWebView as of December 2020.</a> Remove `Libraries/React.xcodeproj/React/Views/RCTWebView.h、RCTWebView.m、RCTWebViewManager.h、RCTWebViewManager.m` in Xcode to remove UIWebView.
+### Install Xcode
 1. Make sure you have the latest version of the Xcode command line tools installed:
-    ```
-    xcode-select --install
-    ```
-1. Set up fastlane match by running `fastlane match init`. __match__ is the alias for the `sync_code_signing` action. It creates all required certificates & provisioning profiles and stores them in a separate git repository. 
-1. Gernerate certificates by `fastlane match appstore`
-1. Once match is set, run `fastlane ios beta version:<version_number> build:<build_number>` to push to TestFlight.
-    For example, `fastlane ios beta version:0.8.1 build:3` (build parameter can be omitted for auto-increment)
+
+   - `xcode-select --install`
+    
+
+### Enable Keychain App
+- Go to 'System Preference -> Internet Accounts -> iCloud (sidebar)'
+    - Look for Keychain and press checkbox.
+
+### Create Certificate Request
+- Go to 'Launchpach', open 'Keychain app'.
+    - Go to 'Keychain Access' menu
+    - Then 'Certificate Assistance'
+    - And “Request a Certificate from a Certificate Authority”
+- Fullfil with email and a name that could identify this cert.
+- For “CA Email Address” leave it blank.
+- And select “Saved to disk”
+- Final file would be something like : `CertificateSigningRequest.certSigningRequest`
+
+### Create Certificate
+- Go to: [Apple Certificate Manager](https://developer.apple.com/account/resources/certificates/list)
+- Click on “+”
+- Select “iOS Distribution (App Store and Ad Hoc)” and “continue”
+- Upload *.certSigningRequest file generated in previous step and “continue”
+- Click “Download” and save the .cert file.
+
+### Create GitHub repo
+- Create a private repo on GitHub and upload the .cert to it
+
+### Configure Fastlane Env
+- Create file ‘.env’ inside “fastlane” folder
+- Check “Fastlane Env File”
+
+### Upload Certs to Apple
+- fastlane match appstore --verbose
+    - In case you want to redo the process:
+     - `fastlane match nuke distribution` (for cleaning keychain keys)
+
+### Generate TestFlight release
+- `fastlane ios beta version:<version> build:<build>  --verbose`
+   - `<version>` : with the form of x.y.z, i.e.: 1.3.4
+   - `<build>` : integer, remove the param for an automatic increment, i.e.: 40
+
+## Troubleshooting
+
+1. <a href="https://developer.apple.com/news/?id=12232019b">The App Store will no longer accept new apps using UIWebView as of April 2020 and app updates using UIWebView as of December 2020.</a> Remove `Libraries/React.xcodeproj/React/Views/RCTWebView.h、RCTWebView.m、RCTWebViewManager.h、RCTWebViewManager.m` in Xcode to remove UIWebView.
+
+
 
