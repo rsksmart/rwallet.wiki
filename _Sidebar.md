@@ -3,4 +3,4 @@
 1. [Build and Deliver - Android](Build-and-Deliver---Android-(Fastlane))
 1. [Build and Deliver - iOS](Build-and-Deliver-iOS-(Fastlane))
 1. User Documentation
-    1. [Backup seed phrase](Backup-Seed-Prhase)
+    1. [Backup seed phrase](Backup-Seed-Phrase)
