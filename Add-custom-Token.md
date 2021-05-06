@@ -1,4 +1,4 @@
-## Add new Token in 3 Steps.
+## Add new custom Token in 3 simple steps
 
 * **Step 1**: In your assets dashboard, go to the botton and click on "Add Asset".
 * **Step 2**: Then you can enable a preload asset, or create a new one by clicking on "+ Custom" on the top or "Add Custom Asset" on the bottom.
