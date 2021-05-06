@@ -4,3 +4,4 @@
 1. [Build and Deliver - iOS](Build-and-Deliver-iOS-(Fastlane))
 1. User Documentation
     1. [Backup seed phrase](Backup-Seed-Phrase)
+    1. [Add custom Token](Add-custom-Token)
