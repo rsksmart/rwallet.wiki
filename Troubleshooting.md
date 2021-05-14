@@ -19,3 +19,33 @@ saga.js:381 initLiveQueryTransactionsRequest.fetchBlockHeights, error: Error: In
 ```
 **- Solution:**
 To fix that particular error, you have to uninstall the app from the device/simulator and reinstall. Go through the setup process, which should create a new session token.
+
+## 1. Eslint --fix
+
+When changing some files, probably eslint will complain about `Prop type 'object' is forbidden  react/forbid-prop-types`. That's due to the deprecation of Prop.object.
+
+**- Error:**
+```
+✖ eslint --fix:
+
+/Users/patricio/workspace/rws/rwallet/src/pages/wallet/transfer.js
+  1218:5  error  Prop type `object` is forbidden  react/forbid-prop-types
+```
+
+**- Solution:**
+We need to change `Prop.object` for `Prop.shape({})`. After that, we could get some more warnings regarding internal shape of the object, in that case we need to pay attention to the warning/error message, and which properties we need to add. 
+I.E.:
+- Error code:
+```
+    state: PropTypes.object.isRequired,
+```
+
+- New code:
+```
+    state: PropTypes.shape({
+      params: PropTypes.shape({
+        coin: PropTypes.string.isRequired,
+        toAddress: PropTypes.string.isRequired,
+      }).isRequired,
+    }).isRequired,
+```
