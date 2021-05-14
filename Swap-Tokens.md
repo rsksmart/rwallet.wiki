@@ -1,6 +1,6 @@
 ## Swap tokens in the testnet
 
-* **Step 1**: First you need to get tRBTC from this faucet: [faucet.rsk.co/](https://faucet.rsk.co)
+* **Step 1**: First you need to get tRBTC from this faucet: [faucet.rsk.co](https://faucet.rsk.co)
 
 * **Step 2**: Install a browser wallet like [Nifty Wallet](https://chrome.google.com/webstore/detail/nifty-wallet/jbdaocneiiinmjbjlgalhcelgbejmnid?hl=en).
 
