@@ -4,7 +4,7 @@
 
 * **Step 2**: Install a browser wallet like [Nifty Wallet](https://chrome.google.com/webstore/detail/nifty-wallet/jbdaocneiiinmjbjlgalhcelgbejmnid?hl=en).
 
-* **Step 3**: Add RSK testnet to the wallet. In the following picture we are using Nifty wallet. First from the top left we select to change network and from the options we select Custom RPC. Then we paste RSK testnet url https://developers.rsk.co/rsk/public-nodes/ as since below. More info here in the [RSKS Developers portal](https://developers.rsk.co/rsk/public-nodes/)
+* **Step 3**: Add RSK testnet to the wallet. Since we are using Nifty in this example, first from the top left corner we select to change the network. Then we select Custom RPC. Finally we paste RSK testnet url https://developers.rsk.co/rsk/public-nodes/ as since below. More info here in the [RSKS Developers portal](https://developers.rsk.co/rsk/public-nodes/)
 
 <img src="https://drive.google.com/uc?id=1Z-Rw0lfU2R6s4WELImSM4ZMkgeKHDFVU" >
 
