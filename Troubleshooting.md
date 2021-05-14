@@ -35,11 +35,11 @@ When changing some files, probably eslint will complain about `Prop type 'object
 **- Solution:**
 We need to change `Prop.object` for `Prop.shape({})`. After that, we could get some more warnings regarding internal shape of the object, in that case we need to pay attention to the warning/error message, and which properties we need to add. 
 I.E.:
-- Error code:
+- **Error code**:
 ```
     state: PropTypes.object.isRequired,
 ```
-- Error message when `git commit`:
+- **Error message** when `git commit`:
 ```
 /Users/patricio/workspace/rws/rwallet/src/pages/wallet/transfer.js
   272:36  error  'navigation.state.params' is missing in props validation            react/prop-types
@@ -47,7 +47,7 @@ I.E.:
   272:52  error  'navigation.state.params.toAddress' is missing in props validation  react/prop-types
 ```
 
-- New code:
+- **New code / Solution**:
 ```
     state: PropTypes.shape({
       params: PropTypes.shape({
