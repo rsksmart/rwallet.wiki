@@ -1,4 +1,4 @@
-## 2. Switching environments
+## 1. Switching environments
 
 When you switch between production and dogfood on the same device. When you initially start the app, it connects to the server and "registers" which creates that token. So if you do that on production and then run the app against dogfood, it can sometime throw this error:
 
@@ -20,7 +20,7 @@ saga.js:381 initLiveQueryTransactionsRequest.fetchBlockHeights, error: Error: In
 **- Solution:**
 To fix that particular error, you have to uninstall the app from the device/simulator and reinstall. Go through the setup process, which should create a new session token.
 
-## 1. Eslint --fix
+## 2. Eslint --fix
 
 When changing some files, probably eslint will complain about `Prop type 'object' is forbidden  react/forbid-prop-types`. That's due to the deprecation of Prop.object.
 
