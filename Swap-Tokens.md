@@ -8,7 +8,7 @@
 
 
 
-<img src="https://drive.google.com/uc?id=1WyeqOl8MVQzRkFiX8DapSDu_FGvNm2tU" width="240">
+<img src="https://drive.google.com/uc?id=1WyeqOl8MVQzRkFiX8DapSDu_FGvNm2tU" >
 
 
 
