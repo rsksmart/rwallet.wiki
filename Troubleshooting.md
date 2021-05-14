@@ -20,6 +20,10 @@ saga.js:381 initLiveQueryTransactionsRequest.fetchBlockHeights, error: Error: In
 **- Solution:**
 To fix that particular error, you have to uninstall the app from the device/simulator and reinstall. Go through the setup process, which should create a new session token.
 
+
+***
+
+
 ## 2. Eslint --fix
 
 When changing some files, probably eslint will complain about `Prop type 'object' is forbidden  react/forbid-prop-types`. That's due to the deprecation of Prop.object.
