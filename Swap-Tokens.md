@@ -6,7 +6,9 @@
 
 * **Step 3**: Then you can swap tRBTC tokens for some test tokens like trUSDT in this link: [app.rskswap.com/swap](https://app.rskswap.com/swap)
 
-<img src="https://drive.google.com/file/d/1WyeqOl8MVQzRkFiX8DapSDu_FGvNm2tU/view?usp=sharing" width="240">
+
+
+<img src="https://drive.google.com/uc?id=1WyeqOl8MVQzRkFiX8DapSDu_FGvNm2tU" width="240">
 
 
 
