@@ -13,3 +13,4 @@ Welcome to the rWallet wiki!
 1. User Documentation
     1. [Backup seed phrase](Backup-Seed-Phrase)
     1. [Add custom Token](Add-custom-Token)
+    1. [Swap Tokens](Swap-Tokens])
