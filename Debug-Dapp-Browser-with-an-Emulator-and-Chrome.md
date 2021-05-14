@@ -4,7 +4,6 @@ The dapp Browser contains many `console.log` statements that are not accessible 
 
 Start your android simulator or device and run the application. If you are on a physical device, shake it. On the emulator, click and press [Ctrl]+[M]. Click the second option, `Debug JS Remotely`.
 
-Start your android simulator or device and run the application. If you are on a physical device, shake it. On the emulator, click and press [Ctrl]+[M]. Click the second option, `Debug JS Remotely`.
 
 ![Debug JS Remotely](https://developerjesse.com/assets/images/2021-04-07/step1-debug-js.jpg)
 
