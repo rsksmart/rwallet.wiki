@@ -39,6 +39,13 @@ I.E.:
 ```
     state: PropTypes.object.isRequired,
 ```
+- Error message when `git commit`:
+```
+/Users/patricio/workspace/rws/rwallet/src/pages/wallet/transfer.js
+  272:36  error  'navigation.state.params' is missing in props validation            react/prop-types
+  272:46  error  'navigation.state.params.coin' is missing in props validation       react/prop-types
+  272:52  error  'navigation.state.params.toAddress' is missing in props validation  react/prop-types
+```
 
 - New code:
 ```
