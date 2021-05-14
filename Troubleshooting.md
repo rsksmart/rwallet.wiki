@@ -1,4 +1,4 @@
-## 1. Switching environments
+## 2. Switching environments
 
 When you switch between production and dogfood on the same device. When you initially start the app, it connects to the server and "registers" which creates that token. So if you do that on production and then run the app against dogfood, it can sometime throw this error:
 
