@@ -6,9 +6,9 @@
 
 * **Step 3**: Add RSK testnet to the wallet: Since we are using Nifty in this example, first from the top left corner we select to change the network. Then we select Custom RPC.
 
-* **Step 4**:  Finally we paste the RSK testnet URL `https://public-node.testnet.rsk.co/`. More info can be found in the [RSK Developers portal](https://developers.rsk.co/rsk/public-nodes/)
+* **Step 4**:  Then, paste the RSK testnet URL `https://public-node.testnet.rsk.co/`. More info can be found in the [RSK Developers portal](https://developers.rsk.co/rsk/public-nodes/)
 
-* **Step 5**: Then you can swap tRBTC tokens for some test tokens like trUSDT in this link: [app.rskswap.com/swap](https://app.rskswap.com/swap)
+* **Step 5**: Finally, you can swap tRBTC tokens for some test tokens like trUSDT in this link: [app.rskswap.com/swap](https://app.rskswap.com/swap)
 
 
 
