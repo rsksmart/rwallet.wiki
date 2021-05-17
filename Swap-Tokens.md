@@ -13,13 +13,10 @@
 * **Step 4**: Then you can swap tRBTC tokens for some test tokens like trUSDT in this link: [app.rskswap.com/swap](https://app.rskswap.com/swap)
 
 
-
-<img width="544" alt="faucet" src="https://user-images.githubusercontent.com/85146/118557736-d7123d80-b722-11eb-9870-161798c246de.png">
-<img width="357" alt="Input testnet" src="https://user-images.githubusercontent.com/85146/118557740-da0d2e00-b722-11eb-847c-062f969e7a30.png">
-<img width="361" alt="Select custom RPC" src="https://user-images.githubusercontent.com/85146/118557741-daa5c480-b722-11eb-9522-6ddeb0250c31.png">
-<img width="417" alt="install" src="https://user-images.githubusercontent.com/85146/118557744-daa5c480-b722-11eb-9073-8d160f967dd3.png">
-
-
+<img width="544" alt="faucet" src="https://user-images.githubusercontent.com/85146/118558163-7c2d1600-b723-11eb-9939-ecea1147d28c.png">
+<img width="417" alt="install" src="https://user-images.githubusercontent.com/85146/118558175-7f280680-b723-11eb-89f5-ec0977d38a45.png">
+<img width="357" alt="Input testnet" src="https://user-images.githubusercontent.com/85146/118558177-7fc09d00-b723-11eb-96f4-75721a912eef.png">
+<img width="355" alt="Select custom RPC" src="https://user-images.githubusercontent.com/85146/118558178-80593380-b723-11eb-9391-b69cb9b002dc.png">
 
 
 <img src="https://drive.google.com/uc?id=1WyeqOl8MVQzRkFiX8DapSDu_FGvNm2tU" >
