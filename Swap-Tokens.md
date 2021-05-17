@@ -16,8 +16,10 @@
 
 | Step 1 | Step 2 | Step 3 | Step 4 |
 | --- | --- | --- | --- |
-|<img width="240" alt="faucet" src="https://user-images.githubusercontent.com/85146/118558163-7c2d1600-b723-11eb-9939-ecea1147d28c.png">|<img width="240" alt="install" src="https://user-images.githubusercontent.com/85146/118558175-7f280680-b723-11eb-89f5-ec0977d38a45.png">|<img width="240" alt="Input testnet" src="https://user-images.githubusercontent.com/85146/118558177-7fc09d00-b723-11eb-96f4-75721a912eef.png">
-|<img width="240" alt="Select custom RPC" src="https://user-images.githubusercontent.com/85146/118558178-80593380-b723-11eb-9391-b69cb9b002dc.png">|
+|<img width="240" alt="faucet" src="https://user-images.githubusercontent.com/85146/118558163-7c2d1600-b723-11eb-9939-ecea1147d28c.png">|<img width="240" alt="install" src="https://user-images.githubusercontent.com/85146/118558175-7f280680-b723-11eb-89f5-ec0977d38a45.png">|<img width="240" alt="Input testnet" src="https://user-images.githubusercontent.com/85146/118558177-7fc09d00-b723-11eb-96f4-75721a912eef.png">|<img width="240" alt="Select custom RPC" src="https://user-images.githubusercontent.com/85146/118558178-80593380-b723-11eb-9391-b69cb9b002dc.png">|
+
+
+
 
 <img src="https://drive.google.com/uc?id=1WyeqOl8MVQzRkFiX8DapSDu_FGvNm2tU" >
 
