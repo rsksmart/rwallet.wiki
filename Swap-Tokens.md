@@ -14,6 +14,14 @@
 
 
 
+<img width="544" alt="faucet" src="https://user-images.githubusercontent.com/85146/118557736-d7123d80-b722-11eb-9870-161798c246de.png">
+<img width="357" alt="Input testnet" src="https://user-images.githubusercontent.com/85146/118557740-da0d2e00-b722-11eb-847c-062f969e7a30.png">
+<img width="361" alt="Select custom RPC" src="https://user-images.githubusercontent.com/85146/118557741-daa5c480-b722-11eb-9522-6ddeb0250c31.png">
+<img width="417" alt="install" src="https://user-images.githubusercontent.com/85146/118557744-daa5c480-b722-11eb-9073-8d160f967dd3.png">
+
+
+
+
 <img src="https://drive.google.com/uc?id=1WyeqOl8MVQzRkFiX8DapSDu_FGvNm2tU" >
 
 
