@@ -10,8 +10,8 @@
 
 
 
-| Step 1 | Step 2 | Step 3 | Step 4 |
-| --- | --- | --- | --- |
+| Step 1 | Step 2 | Step 3 | 
+| --- | --- | --- |
 |<img width="240" alt="install" src="https://user-images.githubusercontent.com/85146/118558175-7f280680-b723-11eb-89f5-ec0977d38a45.png">|<img width="240" alt="faucet" src="https://user-images.githubusercontent.com/85146/118558163-7c2d1600-b723-11eb-9939-ecea1147d28c.png">|<img width="240" alt="Select custom RPC" src="https://user-images.githubusercontent.com/85146/118560808-4db13a00-b727-11eb-8af4-a11e6955e17f.png">|
 
 | Step 4 | Step 5 |
