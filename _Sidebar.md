@@ -1,4 +1,4 @@
-[Home](/)
+[Home]()
 1. [Prerequisites](prerequisites)
 1. [Getting Started](Getting-Started)
 1. [Setup Local Environment](Setup-Local-environment)
