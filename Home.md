@@ -2,7 +2,7 @@ Welcome to the rWallet wiki!
 
 <!-- Uncomment when actions are enabled
 [![Node.js CI](https://github.com/rsksmart/rwallet/actions/workflows/node.js.yml/badge.svg)](https://github.com/rsksmart/rwallet/actions/workflows/node.js.yml) -->
-
+1. [Prerequisites](prerequisites)
 1. [Getting Started](Getting-Started)
 1. [Setup Local Environment](Setup-Local-environment)
 1. [How to debug Dapp](Debug-Dapp-Browser-with-an-Emulator-and-Chrome)
