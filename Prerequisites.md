@@ -1,3 +1,6 @@
+### General
+
+node.js `>=12` and compatible npm version.
 
 ### To run on Android
 1. In order to run this App in Android Simulator, **Android Studio** needs to be installed with Android SKD 11 (Api level 30). Please refer to [https://developer.android.com/studio](https://developer.android.com/studio)
