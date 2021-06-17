@@ -28,3 +28,6 @@
 ```
 ReferenceError: globalThis is not defined #2795
 ```
+
+Also there is a known issue with macs with **M1**
+- To solve it, follow this solution: https://stackoverflow.com/questions/67282416/load-error-while-trying-to-install-cocoapods-in-macbook-air-running-osx-11-2-2-w
