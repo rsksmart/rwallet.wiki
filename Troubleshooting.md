@@ -60,3 +60,13 @@ I.E.:
       }).isRequired,
     }).isRequired,
 ```
+
+## 3. Cocoapods with M1
+
+There is a known issue with macs with **M1** and Cocoapods.
+```
+LoadError - dlopen(/usr/local/Cellar/cocoapods/1.10.1_1/libexec/gems/ffi-1.15.0/lib/ffi_c.bundle, 0x0009): missing compatible arch in ...
+```
+
+
+- To solve it, follow this solution: https://stackoverflow.com/questions/67282416/load-error-while-trying-to-install-cocoapods-in-macbook-air-running-osx-11-2-2-w
