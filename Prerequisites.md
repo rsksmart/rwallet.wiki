@@ -1,6 +1,6 @@
 ### General
 
-node.js `>=12` and compatible npm version.
+- NodeJS : node.js `>=12` and compatible npm version.
 
 ### To run on Android
 1. In order to run this App in Android Simulator, **Android Studio** needs to be installed with Android SKD 11 (Api level 30). Please refer to [https://developer.android.com/studio](https://developer.android.com/studio)
@@ -20,6 +20,8 @@ node.js `>=12` and compatible npm version.
         ```
 
 ### To run on iOS Devices
+1. Cocoapods installed: https://cocoapods.org/
+     1. After `npm i`, go to `./ios/` folder and run `pod install`.
 1. XCode needs to be installed (v11.x). iOS simulator will be installed along with XCode.
 
 **Note:** When running  `npm install ` with xCode 12.x it throws the following error:
