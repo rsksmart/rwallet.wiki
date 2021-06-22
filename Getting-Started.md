@@ -5,8 +5,8 @@ The first three steps are needed for both Android and iOS devices.
 
 1. `npm install` to install dependencies (or `npm i`). 
     1. If you are using **Windows**, use `npm run install:windows` to install and fix the broken metro-config blacklist.js file.
-
-1. Create an environment variable file named `.env` in the root directory
+    1. If you want to run **iOS**, run `npm run podinstall` to install pod dependencies and link it to the project.
+1.Create an environment variable file named `.env` in the root directory
     ```
     # Parse server configuration
     # Server URL https://rwallet.app/v1
