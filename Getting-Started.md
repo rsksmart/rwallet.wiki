@@ -1,8 +1,6 @@
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
 
-The first three steps are needed for both Android and iOS devices.
-
 1. `npm install` to install dependencies (or `npm i`). 
     1. If you are using **Windows**, use `npm run install:windows` to install and fix the broken metro-config blacklist.js file.
     1. If you want to run **iOS**, run `npm run podinstall` to install pod dependencies and link it to the project.
