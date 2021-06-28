@@ -24,7 +24,8 @@ The first three steps are needed for both Android and iOS devices.
 1.  In order to use **firebase messaging** on Android/iOS:
     1. Add `google-services.json` file to Android: `./android/app/`.
     1. Add `GoogleService-Info.plist` file to iOS: `./ios/rwallet/`.
-1. (for iOS only) `npm run podinstall` : will install all pods from `ios/Podfile`. 
+1. (for iOS only) `npm run podinstall` : will install all pods from `ios/Podfile`
+
 1.`npm run android` or `npm run ios`. The script will first start server daemon in a separate terminal window, the same effect as `npm run start`. You should see console output like below.
     ```
     > rwallet@0.0.1 start /Users/mikasa/Documents/repos/rwallet
